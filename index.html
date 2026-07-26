@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Thangavel S - AI & Data Science Student at JP College of Engineering specializing in Machine Learning, Computer Vision, and IEEE Research.">
+    <meta name="keywords" content="Thangavel S, AI Student, Data Science, Portfolio, Machine Learning, Computer Vision, IEEE, JP College of Engineering">
+    <meta name="author" content="Thangavel S">
+    <title>Thangavel S | AI & Data Science Portfolio</title>
+    
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Canvas Animation -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-name">Thangavel<span class="dot">.</span>S</span>
+                <span class="badge-role">
+                    <img src="projects/profile.jpg" alt="Profile" class="profile-img">
+                </span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About Me</a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
+                    <li><a href="#projects" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+                    <li><a href="#research" class="nav-link"><i class="fa-solid fa-newspaper"></i> Research & IEEE</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-outline btn-sm">Get In Touch</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-slide-up">
+                    Hi, I'm <span class="gradient-text">Thangavel S</span>
+                </h1>
+                <p class="hero-description animate-slide-up">
+                    Student pursuing <strong>B.Tech in Artificial Intelligence & Data Science</strong> at <strong>JP College of Engineering</strong>. Interested in learning software development, exploring AI & Data Science concepts, and building practical technology projects.
+                </p>
+
+                <div class="hero-buttons animate-slide-up">
+                    <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Explore Projects</a>
+                    <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+                </div>
+
+                <div class="hero-stats animate-fade-in">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">Learning Dedication</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="3">0</span><span class="stat-plus">rd Yr</span>
+                        <span class="stat-label">B.Tech Student</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual animate-fade-in">
+                <div class="visual-card-wrapper">
+                    <div class="glowing-border"></div>
+                    <div class="visual-card">
+                        <div class="card-header">
+                            <div class="window-controls">
+                                <span class="control red"></span>
+                                <span class="control yellow"></span>
+                                <span class="control green"></span>
+                            </div>
+                            <span class="card-title">student_profile.py</span>
+                        </div>
+                        <div class="code-body">
+<pre><code><span class="code-keyword">class</span> <span class="code-class">StudentProfile</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):
+        self.name = <span class="code-string">"Thangavel S"</span>
+        self.degree = <span class="code-string">"B.Tech AI & Data Science"</span>
+        self.institution = <span class="code-string">"JP College of Engineering"</span>
+        self.basic_skills = [<span class="code-string">"C"</span>, <span class="code-string">"C++"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"Java"</span>]
+        self.interests = [<span class="code-string">"AI & Data Science"</span>, <span class="code-string">"IoT Safety Projects"</span>]
+
+profile = StudentProfile()
+print(<span class="code-string">"Learning and building step by step 🚀"</span>)</code></pre>
+                        </div>
+                        <div class="card-footer">
+                            <span class="status-indicator online"></span>
+                            <span>Status: Learning & Building Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="sub-title"><i class="fa-solid fa-id-card"></i> Get To Know Me</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-info-box glass-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p class="institution">B.Tech Artificial Intelligence & Data Science</p>
+                    <p class="college"><i class="fa-solid fa-building-columns"></i> JP College of Engineering</p>
+                    <p class="desc">Pursuing coursework in core programming languages, database systems, web fundamentals, and introductory artificial intelligence concepts.</p>
+                </div>
+
+                <div class="about-info-box glass-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>Learning Focus</h3>
+                    <p class="institution">Software Development & AI Basics</p>
+                    <p class="college"><i class="fa-solid fa-code"></i> Practical Learning</p>
+                    <p class="desc">Focused on building a solid understanding of software logic, database queries, and exploring how technology can solve practical real-world problems.</p>
+                </div>
+
+                <div class="about-info-box glass-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3>Student Projects</h3>
+                    <p class="institution">Hands-on Project Exploration</p>
+                    <p class="college"><i class="fa-solid fa-microchip"></i> Hardware & Software Integration</p>
+                    <p class="desc">Applying basic concepts through student projects like the Smart Helmet safety system, SkyGuard Drone concept, and Smart Door alert system.</p>
+                </div>
+            </div>
+
+            <!-- Detailed Narrative -->
+            <div class="about-details-card glass-card">
+                <div class="details-text">
+                    <h3>Building Foundations in <span class="cyan-text">Technology & AI</span></h3>
+                    <p>
+                        I am <strong>Thangavel S</strong>, a B.Tech Artificial Intelligence & Data Science student at <strong>JP College of Engineering</strong>. I enjoy learning computer programming, understanding software concepts, and applying my knowledge through hands-on student projects.
+                    </p>
+                    <p>
+                        I have built basic projects like the Smart Helmet safety system, SkyGuard Drone air quality concept, and Smart Door notification alert system to strengthen my practical understanding of hardware sensors, microcontrollers, and software logic.
+                    </p>
+
+                    <div class="personal-info-grid">
+                        <div class="info-item">
+                            <span class="info-label"><i class="fa-solid fa-user"></i> Name:</span>
+                            <span class="info-value">Thangavel S</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fa-solid fa-user-graduate"></i> Degree:</span>
+                            <span class="info-value">B.Tech AI & DS</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fa-solid fa-school"></i> Institution:</span>
+                            <span class="info-value">JP College of Engineering</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fa-solid fa-location-dot"></i> Location:</span>
+                            <span class="info-value">Tamil Nadu, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="sub-title"><i class="fa-solid fa-gears"></i> Knowledge & Learning</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="skills-wrapper">
+                <!-- Skill Category 1 -->
+                <div class="skill-category glass-card">
+                    <h3 class="category-header"><i class="fa-solid fa-laptop-code"></i> Core Programming & Web (Basic Knowledge)</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>C / C++</span>
+                                <span>Basic</span>
+                            </div>
+                            <div class="progress-line" data-percent="60%"><span style="width: 60%;"></span></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Java</span>
+                                <span>Basic</span>
+                            </div>
+                            <div class="progress-line" data-percent="55%"><span style="width: 55%;"></span></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>SQL & Databases</span>
+                                <span>Basic</span>
+                            </div>
+                            <div class="progress-line" data-percent="65%"><span style="width: 65%;"></span></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML5 & CSS3</span>
+                                <span>Basic</span>
+                            </div>
+                            <div class="progress-line" data-percent="70%"><span style="width: 70%;"></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2 -->
+                <div class="skill-category glass-card">
+                    <h3 class="category-header"><i class="fa-solid fa-brain"></i> AI, ML & Data Science (Learning Interest)</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Artificial Intelligence</span>
+                                <span>Basic Awareness</span>
+                            </div>
+                            <div class="progress-line" data-percent="50%"><span style="width: 50%;"></span></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Machine Learning</span>
+                                <span>Learning Fundamentals</span>
+                            </div>
+                            <div class="progress-line" data-percent="50%"><span style="width: 50%;"></span></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Data Science Concepts</span>
+                                <span>Basic Awareness</span>
+                            </div>
+                            <div class="progress-line" data-percent="50%"><span style="width: 50%;"></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 3 -->
+                <div class="skill-category glass-card">
+                    <h3 class="category-header"><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Platforms (Basic Usage)</h3>
+                    <div class="skill-tags">
+                        <span class="skill-pill"><i class="fa-brands fa-github"></i> Git & GitHub</span>
+                        <span class="skill-pill"><i class="fa-solid fa-terminal"></i> VS Code</span>
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> SQL Database Tools</span>
+                        <span class="skill-pill"><i class="fa-solid fa-code"></i> C / C++ Compilers</span>
+                        <span class="skill-pill"><i class="fa-solid fa-laptop-code"></i> Arduino IDE</span>
+                        <span class="skill-pill"><i class="fa-brands fa-html5"></i> Web Fundamentals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="sub-title"><i class="fa-solid fa-diagram-project"></i> Practical Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <!-- Project Filters -->
+            <div class="filter-controls text-center">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="iot">IoT & Hardware</button>
+                <button class="filter-btn" data-filter="cv">AI & Robotics Concept</button>
+                <button class="filter-btn" data-filter="ml">Security Systems</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1: Smart Helmet -->
+                <div class="project-card glass-card" data-category="iot">
+                    <div class="project-header-bar">
+                        <span class="project-badge">IoT & Safety System</span>
+                        <div class="project-links">
+                            <a href="#" class="icon-link" aria-label="Github Repo"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="icon-link" aria-label="Project Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-icon-box">
+                            <i class="fa-solid fa-helmet-safety"></i>
+                        </div>
+                        <h3>Smart Helmet</h3>
+                        <p>An IoT-based helmet integration system designed to improve rider safety by ensuring that the bike ignition is enabled only when the rider is wearing the helmet.</p>
+                        <div class="project-tech-stack">
+                            <span>RF Transmitter</span>
+                            <span>RF Receiver</span>
+                            <span>Relay Module</span>
+                            <span>Ignition System</span>
+                        </div>
+                    </div>
+                    <div class="project-footer-btn">
+                        <button class="btn btn-primary btn-block view-project-btn" data-project="smart-helmet">
+                            <i class="fa-solid fa-circle-info"></i> View Project
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: SkyGuard Drone -->
+                <div class="project-card glass-card" data-category="cv">
+                    <div class="project-header-bar">
+                        <span class="project-badge">AI & Environmental Robotics</span>
+                        <div class="project-links">
+                            <a href="#" class="icon-link" aria-label="Github Repo"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="icon-link" aria-label="Project Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-icon-box">
+                            <i class="fa-solid fa-helicopter"></i>
+                        </div>
+                        <h3>SkyGuard Drone</h3>
+                        <p>An AI-powered autonomous drone system designed to monitor air quality in real time, identify pollution clouds and support targeted air-quality improvement.</p>
+                        <div class="project-tech-stack">
+                            <span>AI</span>
+                            <span>Autonomous Drone</span>
+                            <span>PMS5003</span>
+                            <span>ESP32</span>
+                        </div>
+                    </div>
+                    <div class="project-footer-btn">
+                        <button class="btn btn-primary btn-block view-project-btn" data-project="skyguard-drone">
+                            <i class="fa-solid fa-circle-info"></i> View Project
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Smart Door -->
+                <div class="project-card glass-card" data-category="ml">
+                    <div class="project-header-bar">
+                        <span class="project-badge">IoT & Security Systems</span>
+                        <div class="project-links">
+                            <a href="#" class="icon-link" aria-label="Github Repo"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="icon-link" aria-label="Project Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-icon-box">
+                            <i class="fa-solid fa-door-closed"></i>
+                        </div>
+                        <h3>Smart Door</h3>
+                        <p>An IoT-based smart door notification alert system designed to improve security by detecting door activity and sending real-time notifications to the user.</p>
+                        <div class="project-tech-stack">
+                            <span>Python</span>
+                            <span>Embedded C</span>
+                            <span>ESP8266</span>
+                            <span>Sensors</span>
+                        </div>
+                    </div>
+                    <div class="project-footer-btn">
+                        <button class="btn btn-primary btn-block view-project-btn" data-project="smart-door">
+                            <i class="fa-solid fa-circle-info"></i> View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & IEEE Section -->
+    <section class="section research-section" id="research">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="sub-title"><i class="fa-solid fa-book-bookmark"></i> Academic Research Interest</span>
+                <h2 class="section-title">Research & <span class="gradient-text">IEEE</span></h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="research-grid">
+                <!-- Card 1 -->
+                <div class="research-card glass-card">
+                    <div class="research-badge"><i class="fa-solid fa-lightbulb"></i> Student Research Interest</div>
+                    <h3>IoT-Based Smart Helmet System for Improving Rider Safety</h3>
+                    <p class="research-meta"><i class="fa-regular fa-calendar"></i> Academic Project Exploration | JP College of Engineering</p>
+                    <p class="research-desc">This student research focuses on using RF communication and a helmet-based ignition control system to encourage helmet usage and improve rider safety.</p>
+                    <ul class="research-highlights">
+                        <li><i class="fa-solid fa-check cyan-text"></i> Explores RF transmitter and receiver integration for wireless ignition interlock</li>
+                        <li><i class="fa-solid fa-check cyan-text"></i> Designed to encourage safety compliance among two-wheeler riders</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="research-card glass-card">
+                    <div class="research-badge"><i class="fa-solid fa-book-open"></i> Technical Learning Interest</div>
+                    <h3>Exploring IoT & Embedded Systems for Safety Solutions</h3>
+                    <p class="research-meta"><i class="fa-regular fa-calendar"></i> Student Academic Focus</p>
+                    <p class="research-desc">Interested in studying how sensors, microcontrollers, and wireless modules can be integrated to build affordable safety and notification systems.</p>
+                    <ul class="research-highlights">
+                        <li><i class="fa-solid fa-check cyan-text"></i> Learning sensor integration and microcontroller logic</li>
+                        <li><i class="fa-solid fa-check cyan-text"></i> Focus on practical and low-cost safety applications</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <span class="sub-title"><i class="fa-solid fa-comments"></i> Start a Conversation</span>
+                <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Info Cards Column -->
+                <div class="contact-info-col">
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:thangxvel07@gmail.com" class="contact-link">thangxvel07@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919677804159" class="contact-link">+91 9677804159</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fa-solid fa-building-columns"></i></div>
+                        <div>
+                            <h4>Institution</h4>
+                            <p>JP College of Engineering</p>
+                            <span>B.Tech AI & Data Science Department</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Tamil Nadu, India</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links-card glass-card">
+                        <h4>Contact With Me</h4>
+                        <div class="social-icons">
+                            <a href="https://www.linkedin.com/in/thangavel-s-83209a390/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com/sthangavel2007-stack" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="mailto:thangxvel07@gmail.com" class="social-btn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                            <a href="tel:+919677804159" class="social-btn" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="contact-form-col">
+                    <form class="contact-form glass-card" id="contact-form">
+                        <h3>Send Me a Message</h3>
+                        <p>Interested in collaborating on AI research, internship opportunities, or technical projects? Drop a line below!</p>
+                        
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="e.g. AI Internship / Project Collaboration" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                        
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="logo">
+                    <span class="logo-name">Thangavel<span class="dot">.</span>S</span>
+                </a>
+                <p>AI & Data Science Student | JP College of Engineering</p>
+            </div>
+            <div class="footer-center">
+                <p>&copy; 2026 Thangavel S. Designed with HTML, CSS & JavaScript.</p>
+            </div>
+            <div class="footer-right">
+                <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal Popup -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true">
+        <div class="modal-card glass-card">
+            <button class="modal-close" id="modal-close" aria-label="Close Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="modal-header">
+                <span class="project-badge" id="modal-badge">Category</span>
+                <h2 id="modal-title" class="gradient-text">Project Title</h2>
+            </div>
+
+            <div class="modal-body" id="modal-body">
+                <!-- Dynamically injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
